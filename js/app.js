@@ -13,107 +13,103 @@ $( document ).ready(function() {
 
   const myQuestions = [
     {
-      heading: "musical",
-      questionAlt: "Caitlin and Greg looking starstruck, holding photos of Myron outside the performance venue",
-      answerAlt: "Myron staring into the distance, with other kids waving scarves around him during the performance",
-      question: "What musical did Myron’s school put on this spring? ",
+      heading: "fracture",
+      questionAlt: "",
+      answerAlt: "",
+      question: "This summer Myron broke his arm. How did he break it?",
       answers:{
-        a: "The Wizard of Oz",
-        b: "Hair",
-        c: "Finding Nemo",
-        d: "Shrek"
-      },
-      correctAnswer: "a",
-      correctness: false,
-      linkText: "Photo credit: Kath Connolly"
-    },
-    {
-      heading: "poet",
-      questionAlt: "Our friend, Max reading a poem in front of a set table, with guests standing around the table",
-      answerAlt: "Guests gathered around the table",
-      question: "Emily, Mike and Myron attended our friend, Max’s dinner party honoring which 18th century poet?",
-      answers:{
-        a: "William Blake ",
-        b: "Robert Burns",
-        c: "William Wordsworth ",
-        d: "Johann Wolfgang von Goethe"
+        a: "Climbing a tree",
+        b: "Monkey bars",
+        c: "Trampoline park",
+        d: "Rock climbing"
       },
       correctAnswer: "b",
-      correctness: false,
-      link: "https://en.wikipedia.org/wiki/Burns_supper",
-      linkText: "Learn more about the Scottish Burns Supper tradition. Thank you, Max!"
-    },
-    {
-      heading: "sport",
-      questionAlt: "Myron throwing a snowball",
-      answerAlt: "Mike and Myron in posed official tee ball photo, proving they did participate in tee ball.",
-      question: "What sport did Myron <strong>not</strong> participate in this year?",
-      answers:{
-        a: "tee ball",
-        b: "rock climbing",
-        c: "karate",
-        d: "basketball"
-      },
-      correctAnswer: "d",
-      correctness: false,
-      linkText: "See, we played tee ball. After one season, Myron declared he no longer wanted to participate in ball sports."
-    },
-    {
-      heading: "badge",
-      questionAlt: "Myron in a desert landscape, dumping something out of his shoe",
-      answerAlt: "Myron sporting his junior ranger badge",
-      question: "Myron received his Junior Ranger Badge after visiting which national park this spring?",
-      answers:{
-        a: "Canyon of the Ancients",
-        b: "Mesa Verde",
-        c: "Joshua Tree",
-        d: "Grand Canyon"
-      },
-      correctAnswer: "a",
       correctness: false
     },
     {
-      heading: "mall",
-      questionAlt: "Close-up photo of Secret Mall Apartment film poster, with Emily's name visible in the credits",
-      answerAlt: "Still image from Secret Mall Apartment film, with Colin showing part of the model he made of the Providence Place Mall and the secret apartment",
-      question: "In March, Secret Mall Apartment had its national debut at the Providence Place Mall. Over the course of the year it became the 8th top grossing documentary of 2025, narrowly beating out which other Documentary?",
+      heading: "disneyland",
+      questionAlt: "",
+      answerAlt: "",
+      question: "This winter we went to Disneyland with Grandma Sue. Myron’s favorite ride was:",
       answers:{
-        a: "Cheech and Chong's Last Movie",
-        b: "No Other Land",
-        c: "CatVideoFest 2025",
-        d: "Taylor Swift: the Official Release Party of a Showgirl"
-      },
-      correctAnswer: "a",
-      correctness: false,
-      link: "https://www.the-numbers.com/market/2025/genre/Documentary",
-      linkText: "Domestic Box Office Performance for Documentary Movies in 2025"
-    },
-    {
-      heading: "work",
-      questionAlt: "Photo of a whiteboard with the text, 'Please consult your scum master before having kittens do your coding. Too late. They are doing it right meow. Cats write purrrrrrl.'",
-      answerAlt: "Molly standing on top of a laser printer",
-      question: "Despite the current political environment, Mike continues to work on software for which federal government agency / department?",
-      answers:{
-        a: "Veterans Affairs",
-        b: "Department of Education",
-        c: "Centers for Medicare and Medicaid Services",
-        d: "The Corporation for National and Community Service"
+        a: "The Matterhorn",
+        b: "Big Thunder Mountain",
+        c: "Mr. Toad's Wild Ride",
+        d: "The Haunted Mansion"
       },
       correctAnswer: "c",
       correctness: false
     },
     {
-      heading: "award",
-      questionAlt: "Em seated on a balcony and smiling at the camera",
-      answerAlt: "A printed award certificate that says, 'OCCR Preesnts: AppleFest 2025. This certificate is awarded to Emily Ustach for winning first place in the best presentation category fo AppleFest 2025. Awarded October 28, 2025.'",
-      question: "What award did Emily win this year?",
+      heading: "blizzard",
+      questionAlt: "",
+      answerAlt: "",
+      question: "What delicious treat did Mike and Myron make during the historic Blizzard of 2026?",
       answers:{
-        a: "'Best Documentary' at the Rhode Island International Film Fest",
-        b: "'Best Presentation' at AppleFest bake-off 2025",
-        c: "'Best Trunk' in the Edgewood Trunk or Treat ",
-        d: "'Most Patient' in the Engstach Household"
+        a: "Snow cream, a.k.a. scream",
+        b: "Hot chocolate",
+        c: "Ice cream sundaes",
+        d: "Pizza"
+      },
+      correctAnswer: "a",
+      correctness: false,
+      link: "",
+      linkText: ""
+    },
+    {
+      heading: "presentation",
+      questionAlt: "",
+      answerAlt: "",
+      question: "Mike gave a spoken word poetry style presentation at a conference called Code for America Summit. What was the title of his presentation?",
+      answers:{
+        a: "What drum and bugle corps and codesign have in common",
+        b: "What public transit can teach us about user research",
+        c: "The science of user experience and the art of bicycle maintenance",
+        d: "What if government contracting were a musical? Tips for teamwork."
+      },
+      correctAnswer: "d",
+      correctness: false
+    },
+    {
+      heading: "wedding",
+      questionAlt: "",
+      answerAlt: "",
+      question: "This summer Em’s best friend Jeanne celebrated her marriage to Fiona with a big party: What kids costume item did Emily wear while giving a toast to her best friend?",
+      answers:{
+        a: "Glasses and fake nose",
+        b: "Tiara",
+        c: "Blue clown wig",
+        d: "Top hat"
+      },
+      correctAnswer: "c",
+      correctness: false
+    },
+    {
+      heading: "monsoon",
+      questionAlt: "",
+      answerAlt: "",
+      question: "Which pair of people braved a monsoon downpour while touring Mesa Verde National Park?",
+      answers:{
+        a: "Mike & Myron",
+        b: "Emily & Emily’s Mom, Nancy",
+        c: "Myron & Emily’s Dad, Joe",
+        d: "Mike & Emily"
       },
       correctAnswer: "b",
+      correctness: false
+    },
+    {
+      heading: "karate",
+      questionAlt: "",
+      answerAlt: "",
+      question: "Myron has been working hard at Kenpo Karate, what color belt is Myron wearing in Karate?",
+      answers:{
+        a: "White",
+        b: "Yellow",
+        c: "Orange",
+        d: "Green"
+      },
+      correctAnswer: "c",
       correctness: false
     },
     {
