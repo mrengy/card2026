@@ -113,19 +113,18 @@ $( document ).ready(function() {
       correctness: false
     },
     {
-      heading: "ride",
-      questionAlt: "Myron riding a steel cutout silhouette of a sheepdog in a park",
-      answerAlt: "Myron and Mike riding a roller coaster at Storybook Land",
-      question: "What did Myron ride on for the first time this year?",
+      heading: "theater",
+      questionAlt: "",
+      answerAlt: "",
+      question: "This year we have seen a bunch of theater performances, some of which Myron has participated in. Myron’s favorite character that he played was:",
       answers:{
-        a: "A horse",
-        b: "A donkey",
-        c: "A bumper car",
-        d: "A roller coaster"
+        a: "Bee with a giant stinger",
+        b: "Clock with a bone-shattering tick-tock",
+        c: "Mouse King from The Nutcracker",
+        d: "Escaping turkey on Thanksgiving"
       },
       correctAnswer: "d",
-      correctness: false,
-      linkText: "Grammy K took us to Storybok Land!"
+      correctness: false
     },
     {
       heading: "collection",
@@ -142,33 +141,34 @@ $( document ).ready(function() {
       correctness: false
     },
     {
-      heading: "aquarium",
-      questionAlt: "Aquarium snail on plant",
-      answerAlt: "Aquarium snail riding on the thermometer, which is floating in the water",
-      question: "We got a new aquarium. What did we collectively name the snails?",
+      heading: "renaissance faire",
+      questionAlt: "",
+      answerAlt: "",
+      question: "Mike and Myron went to the Ocean State Renaissance Faire. Which court did they get sorted into?",
       answers:{
-        a: "The Comin’ in Hot Crew",
-        b: "The Slowbros",
-        c: "Marcel the Shells",
-        d: "Shells Silverstein"
+        a: "Snail: Your love of knowledge and the pursuit of it makes you fine conversation at the King's banquet table. You hold yourself to a higher standard and take your responsibilities to those around you seriously.",
+        b: "Duck: There’s never a dull moment at Lord Duck’s tables, every feast is filled with joy, laughter, and performances. You’re not afraid to let loose in the name of a good time, especially if it means you get to be goofy.",
+        c: "Dog: You love sitting around the table and supporting others as they share tales of great courage in the face of unknown fears. You’re almost as well known for your accomplishments as you are for your undying loyalty to your friends and liege lord.",
+        d: "Rabbit: You have to keep on your toes during dinner with the Duke lest you find yourself eating shaving cream instead of mashed potatoes. You have an aptitude for solving riddles and finding creative solutions to problems."
+      },
+      correctAnswer: "a",
+      correctness: false,
+      link:"https://www.osrenfaire.com/choose-your-court",
+      linkText: "Thanks to the Ocean State Renaissance Faire."
+    },
+    {
+      heading: "Work",
+      questionAlt: "",
+      answerAlt: "",
+      question: "Em wrapped up three years working at which state agency?",
+      answers:{
+        a: "The RI Department of Education",
+        b: "Serve Rhode Island",
+        c: "RI State Council on the Arts",
+        d: "RI Umbrella Company"
       },
       correctAnswer: "a",
       correctness: false
-    },
-    {
-      heading: "train",
-      questionAlt: "Steam train pulling its cars around a bend on a cliff",
-      answerAlt: "Jeanne, Mike, Em, and Myron in a posed photo on the train, with a frame that says, 'Wanted: dead or alive'",
-      question: "We went on a steam train ride in Colorado with Jeanne. How did we get a free upgrade to first class?",
-      answers:{
-        a: "Myron told a joke",
-        b: "We got a random bonus ticket",
-        c: "Mike wore a Santa Clara Vanguard shirt",
-        d: "Jeanne knew the conductor"
-      },
-      correctAnswer: "c",
-      correctness: false,
-      linkText: "The conductor was a former Blue Devil, and he was excited to see someone representing the drum and bugle corps activity. We had a beautiful ride in a car with a glass roof."
     }
   ]
 
