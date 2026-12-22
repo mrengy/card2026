@@ -102,7 +102,7 @@ $( document ).ready(function() {
       heading: "karate",
       questionAlt: "",
       answerAlt: "",
-      question: "Myron has been working hard at Kenpo Karate, what color belt is Myron wearing in Karate?",
+      question: "Myron has been working hard at Kempo Karate, what color belt is Myron wearing in Karate?",
       answers:{
         a: "White",
         b: "Yellow",
