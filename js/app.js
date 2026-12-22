@@ -127,17 +127,17 @@ $( document ).ready(function() {
       correctness: false
     },
     {
-      heading: "collection",
-      questionAlt: "Molly walking on Myron's back while Myron reads a book in his bed",
-      answerAlt: "A rock with Pikachu painted on it, as well as the text, 'Gotta rock em all'",
-      question: "What item did Myron get his first of from a friend this year and then begin to collect?",
+      heading: "pets",
+      questionAlt: "",
+      answerAlt: "",
+      question: "This year our dear cat Molly passed away. After fostering a rescue dog that did not work out, we adopted a 6month old terrier mix named:",
       answers:{
-        a: "Magic, the Gathering cards",
-        b: "Baseball cards",
-        c: "Stamps",
-        d: "Pokémon cards"
+        a: "ToeJam Earl Engstach",
+        b: "Tessa Blizzard Engstach",
+        c: "Suzy Jawn Engstach",
+        d: "Toothless Daydream Engstach"
       },
-      correctAnswer: "d",
+      correctAnswer: "b",
       correctness: false
     },
     {
@@ -168,7 +168,8 @@ $( document ).ready(function() {
         d: "RI Umbrella Company"
       },
       correctAnswer: "a",
-      correctness: false
+      correctness: false,
+      linkText: "Em is now working at the Rhode Island Afterschool Network."
     }
   ]
 
