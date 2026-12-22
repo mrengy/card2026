@@ -60,7 +60,7 @@ $( document ).ready(function() {
       heading: "presentation",
       questionAlt: "",
       answerAlt: "",
-      question: "Mike gave a spoken word poetry style presentation at a conference called Code for America Summit. What was the title of his presentation?",
+      question: "Mike gave a spoken word style presentation at a conference called Code for America Summit. What was the title of his presentation?",
       answers:{
         a: "What drum and bugle corps and codesign have in common",
         b: "What public transit can teach us about user research",
@@ -74,7 +74,7 @@ $( document ).ready(function() {
       heading: "wedding",
       questionAlt: "",
       answerAlt: "",
-      question: "This summer Em’s best friend Jeanne celebrated her marriage to Fiona with a big party: What kids costume item did Emily wear while giving a toast to her best friend?",
+      question: "This summer Em’s best friend Jeanne celebrated her marriage to Fiona with a big party: What kids costume item did Emily wear while giving a toast to Jeanne?",
       answers:{
         a: "Glasses and fake nose",
         b: "Tiara",
@@ -389,14 +389,14 @@ $( document ).ready(function() {
     var resultsMessage = "Not bad.";
 
     if (ratio <= .5){
-      resultsMessage = "It's a tough quiz!"
+      resultsMessage = "No judgment!"
       // play audio
       $('#not-correct')[0].play();
     } else if (ratio >.5 && ratio <.8){
-      resultsMessage = "Not bad."
+      resultsMessage = "All right."
       $('#number-one')[0].play();
     } else{
-      resultsMessage = "That was amazing!"
+      resultsMessage = "Wow!"
       $('#number-one')[0].play();
     }
 
