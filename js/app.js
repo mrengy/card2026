@@ -14,9 +14,9 @@ $( document ).ready(function() {
   const myQuestions = [
     {
       heading: "fracture",
-      questionAlt: "",
-      answerAlt: "",
-      question: "This summer Myron broke his arm. How did he break it?",
+      questionAlt: "Myron looking tough and showing off a dragon illustration on his cast - illustrated by Suwin Chan",
+      answerAlt: "Myron lounging in a playground structure, arms behind his head",
+      question: "This summer Myron fractured his arm. How did he break it?",
       answers:{
         a: "Climbing a tree",
         b: "Monkey bars",
@@ -28,8 +28,8 @@ $( document ).ready(function() {
     },
     {
       heading: "disneyland",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Myron with his hands in his pockets, walking in a raised planter with a tree. In the background is a fake mountain.",
+      answerAlt: "Myron and Mike on a slow boat ride, with 'Storybook Land' spelled out in flowers behind them",
       question: "This winter we went to Disneyland with Grandma Sue. Myron’s favorite ride was:",
       answers:{
         a: "The Matterhorn",
@@ -42,8 +42,8 @@ $( document ).ready(function() {
     },
     {
       heading: "blizzard",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "A birdfeeder covered with large clumps of snow in the foreground. Background filled with snow and a mound over the play house. So much snow.",
+      answerAlt: "Myron eating homemade ice cream out of a large mixing bowl",
       question: "What delicious treat did Mike and Myron make during the historic Blizzard of 2026?",
       answers:{
         a: "Snow cream, a.k.a. scream",
@@ -58,8 +58,8 @@ $( document ).ready(function() {
     },
     {
       heading: "presentation",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Mike wearing a beanie and slippers in the kitchen",
+      answerAlt: "Mike giving a thumbs up and standingn next to Myron, who is inside a sherrif cutout",
       question: "Mike gave a spoken word style presentation at a conference called Code for America Summit. What was the title of his presentation?",
       answers:{
         a: "What drum and bugle corps and codesign have in common",
@@ -72,8 +72,8 @@ $( document ).ready(function() {
     },
     {
       heading: "wedding",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Jeanne standing behind Em, who is seated. Both are laughing.",
+      answerAlt: "Fiona wearing blue clown wig",
       question: "This summer Em’s best friend Jeanne celebrated her marriage to Fiona with a big party: What kids costume item did Emily wear while giving a toast to Jeanne?",
       answers:{
         a: "Glasses and fake nose",
@@ -86,8 +86,8 @@ $( document ).ready(function() {
     },
     {
       heading: "monsoon",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Visitors looking at cliff dwellings in Mesa Verde",
+      answerAlt: "Nancy with her arm around Em in Mesa Verde",
       question: "Which pair of people braved a monsoon downpour while touring Mesa Verde National Park?",
       answers:{
         a: "Mike & Myron",
@@ -100,8 +100,8 @@ $( document ).ready(function() {
     },
     {
       heading: "karate",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Myron holding a notepad with a picture of a hand",
+      answerAlt: "Myron presenting his orange belt certificate",
       question: "Myron has been working hard at Kempo Karate, what color belt is Myron wearing in Karate?",
       answers:{
         a: "White",
@@ -114,8 +114,8 @@ $( document ).ready(function() {
     },
     {
       heading: "theater",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Myron on stage with a few other kids. Myron looks straight at the camera, with his index and middle fingers pointed at his eyes.",
+      answerAlt: "Myron as the mouse king, with crown, mask with ears and nose, and a large yellow lego block as cheese",
       question: "This year we have seen a bunch of theater performances, some of which Myron has participated in. Myron’s favorite character that he played was:",
       answers:{
         a: "Bee with a giant stinger",
@@ -128,8 +128,8 @@ $( document ).ready(function() {
     },
     {
       heading: "pets",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Dog sitting in Myron's car seat",
+      answerAlt: "Tessa licking Myron's chin while Myron looks sideways",
       question: "This year our dear cat Molly passed away. After fostering a rescue dog that did not work out, we adopted a 6month old terrier mix named:",
       answers:{
         a: "ToeJam Earl Engstach",
@@ -142,8 +142,8 @@ $( document ).ready(function() {
     },
     {
       heading: "renaissance faire",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Myron wearing dragon wings and seated holding a large lemonade",
+      answerAlt: "Myron with his head in a cutout as a snail wearing a crown",
       question: "Mike and Myron went to the Ocean State Renaissance Faire. Which court did they get sorted into?",
       answers:{
         a: "Snail: Your love of knowledge and the pursuit of it makes you fine conversation at the King's banquet table. You hold yourself to a higher standard and take your responsibilities to those around you seriously.",
@@ -158,8 +158,8 @@ $( document ).ready(function() {
     },
     {
       heading: "Work",
-      questionAlt: "",
-      answerAlt: "",
+      questionAlt: "Em holding a home grown pumpkin",
+      answerAlt: "Em wearing a floppy hat at the beach",
       question: "Em wrapped up three years working at which state agency?",
       answers:{
         a: "The RI Department of Education",
