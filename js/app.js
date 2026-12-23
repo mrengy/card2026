@@ -157,7 +157,7 @@ $( document ).ready(function() {
       linkText: "Thanks to the Ocean State Renaissance Faire."
     },
     {
-      heading: "Work",
+      heading: "work",
       questionAlt: "Em holding a home grown pumpkin",
       answerAlt: "Em wearing a floppy hat at the beach",
       question: "Em wrapped up three years working at which state agency?",
